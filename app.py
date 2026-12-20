@@ -7,7 +7,7 @@ def multiply(a,b):
   return a*b
 class TestCalculator(unittest.TestCase):
   def test_add(self):
-    self.assertEqual(add(20,20),40)
+    self.assertEqual(add(10,20),30)
   def test_substract(self):
     self.assertEqual(substract(30,10),20)
   def test_multiply(self):
@@ -15,7 +15,7 @@ class TestCalculator(unittest.TestCase):
 
 if __name__=="__main__":
   print("Student Calculator Application")
-  print("Addition:",add(20,20))
+  print("Addition:",add(10,20))
   print("Substraction:",substract(30,10))
   print("Multiplication:",multiply(6,4))
   print("\nExecuting Automated Tests...\n")
